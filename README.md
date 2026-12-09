@@ -50,8 +50,8 @@ key 只从环境变量 `COINGECKO_API_KEY` 读取，不写文件、不打日志�
 提交前建议再加只读钱包观察（粘贴公开地址看持仓风险，不签名）以强化 Solana 集成深度。
 
 ## Screenshots (live data, 2026-12-09)
-![Live ranking — Data by CoinGecko API](output/screenshots/01-live-ranking.png)
-![Research memo — Data by CoinGecko API](output/screenshots/02-live-memo.png)
+![Live ranking — Data by CoinGecko API](output/screenshots/01-live-ranking.svg)
+![Research memo — Data by CoinGecko API](output/screenshots/02-live-memo.svg)
 
 ## 剩余步骤
 1. ~~跑通 `--live` 真实报告 + 截图~~ 已完成（2026-12-09）。

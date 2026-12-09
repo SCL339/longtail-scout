@@ -1,0 +1,120 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<rect width="1600" height="900" fill="#0b1220"/>
+<text x="70" y="80" font-family="Arial, sans-serif" font-size="46" font-weight="bold" fill="#ffffff">LongTail Scout — Live Ranking</text>
+<text x="70" y="125" font-family="Arial, sans-serif" font-size="24" fill="#8fd3ff">[LIVE DATA] Solana trending pools · Snapshot 2026-12-09 06:11 UTC · Data by CoinGecko API</text>
+<text x="70" y="185" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#9fb3c8">#</text>
+<text x="150" y="185" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#9fb3c8">Token</text>
+<text x="430" y="185" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#9fb3c8">MCap</text>
+<text x="650" y="185" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#9fb3c8">Liquidity</text>
+<text x="900" y="185" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#9fb3c8">24h</text>
+<text x="1120" y="185" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#9fb3c8">Score</text>
+<text x="1330" y="185" font-family="Arial, sans-serif" font-size="22" font-weight="bold" fill="#9fb3c8">Top flag</text>
+<rect x="55" y="193" width="1490" height="46" rx="8" fill="#13203a"/>
+<text x="70" y="225" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">1</text>
+<text x="150" y="225" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">CATE</text>
+<text x="430" y="225" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$19.6M</text>
+<text x="650" y="225" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$1,288k</text>
+<text x="900" y="225" font-family="Arial, sans-serif" font-size="24" fill="#4ade80">+7.6%</text>
+<text x="1120" y="225" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">77.5</text>
+<text x="1330" y="225" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#4ade80">LOW</text>
+<rect x="1210" y="207" width="85" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="243" width="1490" height="46" rx="8" fill="#0f1a2e"/>
+<text x="70" y="275" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">2</text>
+<text x="150" y="275" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">JOB</text>
+<text x="430" y="275" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$3.3M</text>
+<text x="650" y="275" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$205k</text>
+<text x="900" y="275" font-family="Arial, sans-serif" font-size="24" fill="#f87171">-14.6%</text>
+<text x="1120" y="275" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">73.1</text>
+<text x="1330" y="275" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#fbbf24">MED</text>
+<rect x="1210" y="257" width="80" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="293" width="1490" height="46" rx="8" fill="#13203a"/>
+<text x="70" y="325" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">3</text>
+<text x="150" y="325" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">CLAUDIA</text>
+<text x="430" y="325" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$14.1M</text>
+<text x="650" y="325" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$565k</text>
+<text x="900" y="325" font-family="Arial, sans-serif" font-size="24" fill="#4ade80">+22.5%</text>
+<text x="1120" y="325" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">71.6</text>
+<text x="1330" y="325" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#4ade80">LOW</text>
+<rect x="1210" y="307" width="79" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="343" width="1490" height="46" rx="8" fill="#0f1a2e"/>
+<text x="70" y="375" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">4</text>
+<text x="150" y="375" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">SI</text>
+<text x="430" y="375" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$15.0M</text>
+<text x="650" y="375" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$467k</text>
+<text x="900" y="375" font-family="Arial, sans-serif" font-size="24" fill="#4ade80">+3.8%</text>
+<text x="1120" y="375" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">68.1</text>
+<text x="1330" y="375" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#fbbf24">MED</text>
+<rect x="1210" y="357" width="75" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="393" width="1490" height="46" rx="8" fill="#13203a"/>
+<text x="70" y="425" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">5</text>
+<text x="150" y="425" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">ALM</text>
+<text x="430" y="425" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$0.7M</text>
+<text x="650" y="425" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$230k</text>
+<text x="900" y="425" font-family="Arial, sans-serif" font-size="24" fill="#4ade80">+724.0%</text>
+<text x="1120" y="425" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">66.1</text>
+<text x="1330" y="425" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#fbbf24">MED</text>
+<rect x="1210" y="407" width="73" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="443" width="1490" height="46" rx="8" fill="#0f1a2e"/>
+<text x="70" y="475" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">6</text>
+<text x="150" y="475" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">BATON</text>
+<text x="430" y="475" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$3.4M</text>
+<text x="650" y="475" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$270k</text>
+<text x="900" y="475" font-family="Arial, sans-serif" font-size="24" fill="#4ade80">+1.0%</text>
+<text x="1120" y="475" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">65.5</text>
+<text x="1330" y="475" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#fbbf24">MED</text>
+<rect x="1210" y="457" width="72" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="493" width="1490" height="46" rx="8" fill="#13203a"/>
+<text x="70" y="525" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">7</text>
+<text x="150" y="525" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">MIHAO</text>
+<text x="430" y="525" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$2.7M</text>
+<text x="650" y="525" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$205k</text>
+<text x="900" y="525" font-family="Arial, sans-serif" font-size="24" fill="#f87171">-11.8%</text>
+<text x="1120" y="525" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">64.3</text>
+<text x="1330" y="525" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#fbbf24">MED</text>
+<rect x="1210" y="507" width="71" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="543" width="1490" height="46" rx="8" fill="#0f1a2e"/>
+<text x="70" y="575" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">8</text>
+<text x="150" y="575" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">ETCHY</text>
+<text x="430" y="575" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$2.5M</text>
+<text x="650" y="575" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$172k</text>
+<text x="900" y="575" font-family="Arial, sans-serif" font-size="24" fill="#4ade80">+58.1%</text>
+<text x="1120" y="575" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">64.2</text>
+<text x="1330" y="575" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#fbbf24">MED</text>
+<rect x="1210" y="557" width="71" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="593" width="1490" height="46" rx="8" fill="#13203a"/>
+<text x="70" y="625" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">9</text>
+<text x="150" y="625" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">AVA</text>
+<text x="430" y="625" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$7.8M</text>
+<text x="650" y="625" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$952k</text>
+<text x="900" y="625" font-family="Arial, sans-serif" font-size="24" fill="#f87171">-5.1%</text>
+<text x="1120" y="625" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">62.7</text>
+<text x="1330" y="625" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#f87171">HIGH</text>
+<rect x="1210" y="607" width="69" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="643" width="1490" height="46" rx="8" fill="#0f1a2e"/>
+<text x="70" y="675" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">10</text>
+<text x="150" y="675" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">ACT</text>
+<text x="430" y="675" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$11.1M</text>
+<text x="650" y="675" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$1,208k</text>
+<text x="900" y="675" font-family="Arial, sans-serif" font-size="24" fill="#4ade80">+3.7%</text>
+<text x="1120" y="675" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">61.4</text>
+<text x="1330" y="675" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#f87171">HIGH</text>
+<rect x="1210" y="657" width="68" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="693" width="1490" height="46" rx="8" fill="#13203a"/>
+<text x="70" y="725" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">11</text>
+<text x="150" y="725" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">ANSEM</text>
+<text x="430" y="725" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$19.8M</text>
+<text x="650" y="725" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$731k</text>
+<text x="900" y="725" font-family="Arial, sans-serif" font-size="24" fill="#f87171">-12.5%</text>
+<text x="1120" y="725" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">56.8</text>
+<text x="1330" y="725" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#f87171">HIGH</text>
+<rect x="1210" y="707" width="62" height="12" rx="6" fill="#38bdf8"/>
+<rect x="55" y="743" width="1490" height="46" rx="8" fill="#0f1a2e"/>
+<text x="70" y="775" font-family="Arial, sans-serif" font-size="24" fill="#ffffff">12</text>
+<text x="150" y="775" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">SPCX</text>
+<text x="430" y="775" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$14.0M</text>
+<text x="650" y="775" font-family="Arial, sans-serif" font-size="24" fill="#dbeafe">$2,368k</text>
+<text x="900" y="775" font-family="Arial, sans-serif" font-size="24" fill="#4ade80">+1.6%</text>
+<text x="1120" y="775" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#ffffff">53.6</text>
+<text x="1330" y="775" font-family="Arial, sans-serif" font-size="24" font-weight="bold" fill="#f87171">HIGH</text>
+<rect x="1210" y="757" width="59" height="12" rx="6" fill="#38bdf8"/>
+<text x="70" y="855" font-family="Arial, sans-serif" font-size="21" fill="#9fb3c8">Research-priority score only — not investment advice. Data by CoinGecko API.</text></svg>
