@@ -1,6 +1,6 @@
 # LongTail Scout — Solana 长尾代币研究/监控 Agent（原型）
 
-> **状态：Superteam profile 已建、CoinGecko 免费 Analyst key 已邮件收到（key 不入库、不入仓库，仅进程环境使用）；live 已于 2026-12-09 14:11 北京时间跑通真实数据（Solana trending pools，12 个代币过筛，6 测试通过），真实报告在 `output/live-report.md`，截图在 `output/screenshots/`。未公开仓库、未提交。**
+> **状态：已提交 Superteam Earn「Long Tail: A Solana Hackathon」AI Agents 赛道（2026-12-09）。live 已于 2026-12-09 14:11 北京时间跑通真实数据（Solana trending pools，12 个代币过筛，6 测试通过），真实报告在 `output/live-report.md`，截图在 `output/screenshots/`。演示视频（1分46秒）：https://x.com/ChengleShu/status/2130564448624779283 。API key 不入库、不入仓库，仅从环境变量读取。**
 > mock 模式代币、地址、价格均为虚构数据，标注 `[MOCK DATA]`；live 模式标注 `[LIVE DATA]` 并注明 Data by CoinGecko API。不得把 mock 当真实行情或成绩展示（官方规则：伪造结果取消资格）。
 
 ## 它解决什么问题
@@ -11,7 +11,7 @@ Solana 长尾代币数量巨大，人工尽调慢且易踩坑（mint 权限未�
 
 ## 运行（无需 API key，零依赖，Python 3.10+）
 ```bash
-cd coingecko-long-tail
+cd longtail-scout
 python3 agent.py                      # 生成 output/report.md + output/index.html 并打印简报
 python3 agent.py --exclude-high-risk  # 只看无 HIGH 风险旗标的
 python3 agent.py --max-mcap 10000000 --min-liquidity 300000
@@ -47,16 +47,14 @@ key 只从环境变量 `COINGECKO_API_KEY` 读取，不写文件、不打日志�
 
 ## How Solana is used
 监控对象为 Solana 长尾代币与 DEX 池（onchain 数据）；地址校验与观察名单围绕 Solana 代币地址。
-提交前建议再加只读钱包观察（粘贴公开地址看持仓风险，不签名）以强化 Solana 集成深度。
 
 ## Screenshots (live data, 2026-12-09)
 ![Live ranking — Data by CoinGecko API](output/screenshots/01-live-ranking.svg)
 ![Research memo — Data by CoinGecko API](output/screenshots/02-live-memo.svg)
 
-## 剩余步骤
-1. ~~跑通 `--live` 真实报告 + 截图~~ 已完成（2026-12-09）。
-2. ~~≤3 分钟演示视频~~ 已完成 v2（1分46秒，未上传）。
-3. 公开 GitHub 仓库 + 上传视频 + 在 Superteam Earn AI Agents 赛道提交（均需用户确认具体内容；截止 2026-12-16 07:59 北京时间）。
+## Demo
+- 演示视频（1分46秒）：https://x.com/ChengleShu/status/2130564448624779283
+- 真实数据报告：`output/live-report.md`
 
 ## 已知局限
 mock 数据为单快照、无历史序列；评分权重未经回测；live 已跑通但为单次快照；无定时监控/推送。
